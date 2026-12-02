@@ -1,6 +1,7 @@
 # KakatuaUMLs
 
 Diagramas UML do sistema Kakatua Bikes, elaborados com **ModelIO**.
+Esquemático de hardware do projeto, elaborado na plataforma **Fritzing**.
 
 ## Diagramas
 
